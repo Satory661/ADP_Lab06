@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADP_Lab06", "ADP_Lab06\ADP_Lab06.csproj", "{8935F559-6384-46C5-BDE6-ED5DF7438421}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8935F559-6384-46C5-BDE6-ED5DF7438421}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8935F559-6384-46C5-BDE6-ED5DF7438421}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8935F559-6384-46C5-BDE6-ED5DF7438421}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8935F559-6384-46C5-BDE6-ED5DF7438421}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
